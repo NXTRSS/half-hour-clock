@@ -1,0 +1,5 @@
+# Keepalive
+
+GitHub disables scheduled workflows after 60 days of repository inactivity.
+This file is touched periodically to keep the kick watchdog workflow enabled.
+Last touch: 2026-12-24
